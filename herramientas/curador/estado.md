@@ -1,6 +1,6 @@
 # Estado del curador
 
-Memoria del curador entre corridas. El curador lo reescribe cada semana. Última corrida: 9 nov 2026 (`informes/2026-11-09.md`).
+Memoria del curador entre corridas. El curador lo reescribe cada semana. Última corrida: 30 nov 2026 (`informes/2026-11-30.md`).
 
 ## Inventario
 
@@ -18,11 +18,14 @@ Actions sin IA (solo lectura para el curador): «Revisar texto», «Resumen de P
 
 ## Pendientes
 
-- Consultar las fuentes que faltaron el 9 nov 2026: docs.x.ai, Figma MCP, modelcontextprotocol.io, agentskills.io, github.blog/changelog.
-- Confirmar las fechas de Claude Code 2.1.312 a 2.1.319: el changelog no las trae.
+- Cerrar o integrar los PR del curador #36 y #39: los tres reescriben este archivo.
+- Decidir si `curador-semanal.yml` fija `--permission-mode default` (recomendación del 16 nov).
+- `KINO_PERSONA` sin definir en sesiones en la nube (cuarta semana).
 - `personas/nico.md` no existe; lo decide Alejandro con Nico.
-- `KINO_PERSONA` sin definir en sesiones en la nube.
-- Antes de proponer una decisión, contar D-009 (PR #28) y los demás PR abiertos para el número libre.
+- Opcional: `REVIEW.md` en la raíz para `/code-review` (Claude Code 2.1.333).
+- Número libre para decisiones: D-025 (D-024 está en el PR #38).
+- Fuentes con acceso parcial: x.ai/news dio 403; el CHANGELOG de Claude Code y las releases se leen truncados.
+- Fechas de Claude Code 2.1.332 y 2.1.333 salen de releases, no del CHANGELOG.
 - `mentor`: evaluar su retiro desde el 30 dic 2026 (8 semanas desde el PR #12).
 
 ## Fuentes que vigilar
