@@ -1,6 +1,6 @@
 # Estado del curador
 
-Memoria del curador entre corridas. El curador lo reescribe cada semana. Última corrida: 9 nov 2026 (`informes/2026-11-09.md`).
+Memoria del curador entre corridas. El curador lo reescribe cada semana. Última corrida: 15 dic 2026 (`informes/2026-12-15.md`).
 
 ## Inventario
 
@@ -18,11 +18,15 @@ Actions sin IA (solo lectura para el curador): «Revisar texto», «Resumen de P
 
 ## Pendientes
 
-- Consultar las fuentes que faltaron el 9 nov 2026: docs.x.ai, Figma MCP, modelcontextprotocol.io, agentskills.io, github.blog/changelog.
-- Confirmar las fechas de Claude Code 2.1.312 a 2.1.319: el changelog no las trae.
+- Cerrar o integrar los PR del curador #36, #39 y #40: los cuatro reescriben este archivo.
+- Revisar por qué no hubo corrida el 7 dic 2026.
+- Decidir si `curador-semanal.yml` fija `--permission-mode default` (recomendación del 16 nov).
+- `KINO_PERSONA` sin definir en sesiones en la nube (quinta semana).
 - `personas/nico.md` no existe; lo decide Alejandro con Nico.
-- `KINO_PERSONA` sin definir en sesiones en la nube.
-- Antes de proponer una decisión, contar D-009 (PR #28) y los demás PR abiertos para el número libre.
+- Opcional: `REVIEW.md` en la raíz para `/code-review`; probar con `/eval-builder` (Claude Code 2.1.347).
+- Opcional: activar secret scanning de logs de Actions (GitHub, 8 dic 2026).
+- Número libre para decisiones: D-025 (D-024 está en el PR #38).
+- Fuentes con acceso parcial: `x.ai/news` y `api.github.com` dieron 403 por `WebFetch`; el CHANGELOG de Claude Code no trae fechas (se usan las releases por `gh api`); docs.x.ai redirige a docs.grok.com y sus release notes no cargaron.
 - `mentor`: evaluar su retiro desde el 30 dic 2026 (8 semanas desde el PR #12).
 
 ## Fuentes que vigilar
