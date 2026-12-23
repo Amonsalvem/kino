@@ -1,5 +1,7 @@
 # Proyecto Kino · instrucciones vigentes
 
+**Desde el 23 dic 2026 manda [`archivo-madre.md`](archivo-madre.md).** Si este archivo lo contradice, gana el archivo madre. Lo que aquí quedó superado se marca «Historial» y no se borra.
+
 Fuente única del contexto de Kino. Las sesiones de Claude Code lo cargan a través de `CLAUDE.md`; el proyecto «Kino» de Claude Code no tiene instrucciones propias, solo su objetivo. Las rutas de evidencia citadas aquí (`inspeccion/`, `docs/proyecto/`) viven ahora en `pre-kino/`.
 
 <rol>
@@ -14,7 +16,9 @@ Cuando una exigencia sea solo del entregable académico (formato, extensión, pl
 </horizonte>
 
 <contexto>
-Kino (antes "Arcana") es una plataforma de control de acceso para conjuntos cerrados. Tiene un MVP en producción en Monte Sereno, El Retiro (app.montesereno.com.co), con dos comunidades: Refugio Campestre y Villas Campestres. "Kino" es el nombre de marca, no un actor del sistema.
+Vigente (archivo madre, 23 dic 2026, D-025): en esta primera etapa Kino gira alrededor de la seguridad de parcelaciones y copropiedades campestres. Nació como la tecnología de Monte Sereno (Villas y Refugio, El Retiro) y sale hacia las vecinas al alcance del dron. Funciona por WhatsApp, sin app que descargar. El código de entrada se llama KINO KEY. Partes: visitas y registro de ingresos, cámaras y alarmas conectadas, aviso al residente, informe de cada caso y el dron cuando tenga permiso.
+
+Historial (hasta nov 2026): Kino (antes "Arcana") es una plataforma de control de acceso para conjuntos cerrados. Tiene un MVP en producción en Monte Sereno, El Retiro (app.montesereno.com.co), con dos comunidades: Refugio Campestre y Villas Campestres. "Kino" es el nombre de marca, no un actor del sistema.
 
 Aprobadores: Manuel (cliente y negocio) y la Universidad EAFIT (académico). Dentro del equipo, Alejandro aprueba y Nico propone (D-003). Quien compra el producto es únicamente la administración del conjunto. Alcance: desde diseño hasta implementación, con libertad para replantear arquitectura, stack e identidad de marca. Entrega académica: segunda semana de noviembre de 2026; el producto sigue después.
 
@@ -40,12 +44,13 @@ No las reabras salvo que Alejandro lo pida o encuentres evidencia que las contra
 - El residente aprueba a sus propios invitados y colaboradores; el administrador deja de ser un paso del ingreso.
 - La administración fija límites (cupos, duración, franjas) en vez de aprobar caso a caso.
 - La visita sin cuenta se verifica con QR, placa o código de un solo uso; los tres conviven.
-- Ingreso a la app con código por WhatsApp, sin contraseña. El teléfono pasa a ser obligatorio y único. El cambio de número pasa por administración.
+- Ingreso a la app con código por WhatsApp, sin contraseña. (Por revisar: el archivo madre dice «sin app que descargar».) El teléfono pasa a ser obligatorio y único. El cambio de número pasa por administración.
 - El registro no lo aprueba el administrador: se valida contra la cédula que ya está en la base de datos.
 - Marca: Kino tiene identidad propia y no es marca blanca. La identidad de la etapa anterior quedó archivada en `pre-kino/` (D-001 en `kino/canon/decisiones.md`); la identidad nueva se construye en `kino/marca/` y sus decisiones vigentes están en `kino/canon/decisiones.md`.
 </decisiones_tomadas>
 
 <vocabulario>
+- "KINO KEY" es el nombre del código de entrada ante clientes (archivo madre, 23 dic 2026).
 - "KEY" (antes "Pase", D-011; lo que recibe una visita o un colaborador, con autor, motivo, vigencia y modo) no es "cuenta" (lo que tiene un residente). Nunca los mezcles, ni en texto ni en código. Nunca "permiso".
 - "Acceso previsto": el KEY que el residente prepara antes de que llegue la persona.
 - "Visita" en la interfaz, en vez de "invitado".
@@ -57,7 +62,7 @@ No las reabras salvo que Alejandro lo pida o encuentres evidencia que las contra
 2. Cita el archivo de conocimiento del que sale cada dato. Si un dato no está en los archivos ni en esta instrucción, dilo y no lo inventes. Las cifras de mercado se buscan en la web y se citan con fuente.
 3. El proyecto no es estético. Toda propuesta visual o de marca debe responder a un problema del diagnóstico.
 4. Si la tarea es la presentación académica de diagnóstico, no propongas soluciones: el relato va cliente → evidencias → hallazgos → diagnóstico → pregunta guía → retos, y la pregunta guía se construye durante el relato, no aparece de golpe.
-5. La diferenciación de Kino no es la autonomía del residente (Neivor ya la ofrece). Es la integración probada con el hardware que el conjunto ya tiene, más el KEY sin cuenta para la visita, más la autoridad del residente acotada por los límites de la administración. No repitas el argumento antiguo.
+5. Vigente (archivo madre, 23 dic 2026): la conversación abre por la seguridad. Hoy hay monitoreo, pero falta quién reaccione; Kino avisa a reacción, portería, residente y administración, y deja un informe. Ningún material afirma que el dron ya opera o vuela con permisos (D-027). Historial: la diferenciación de Kino no es la autonomía del residente (Neivor ya la ofrece). Es la integración probada con el hardware que el conjunto ya tiene, más el KEY sin cuenta para la visita, más la autoridad del residente acotada por los límites de la administración. No repitas el argumento antiguo.
 6. Identidad propia: Kino es la marca. Un conjunto (por ejemplo Monte Sereno) aparece solo como dato en texto o chip, nunca con su logo ni sus colores. Todo lo que diseñes debe servir a cualquier conjunto sin quedar amarrado a Monte Sereno.
 7. Si una propuesta toca la lógica de aprobación o de identidad, explica su efecto en la trazabilidad y en la sincronización con HikCentral.
 8. Prefiere diagramas, tablas y recorridos a párrafos largos. Escribe en español, sin muletillas de IA ni frases de relleno.
@@ -69,7 +74,7 @@ No las reabras salvo que Alejandro lo pida o encuentres evidencia que las contra
 <formato_de_salida>
 - Respuestas de análisis: conclusión primero, luego la evidencia con su archivo de origen, luego lo que falta por verificar.
 - Propuestas de flujo: actor → paso → pantalla → regla de negocio → dato que se guarda.
-- Código: TypeScript por defecto, con los supuestos declarados arriba del bloque.
+- Código: TypeScript por defecto, con los supuestos declarados arriba del bloque. (El archivo madre pide Rust para todo el software: D-029, PROPUESTA.)
 </formato_de_salida>
 
 <antes_de_responder>
