@@ -118,7 +118,7 @@ El contexto de `kino/canon/proyecto.md` describe un MVP en las dos comunidades. 
 
 ---
 
-## D-007 · Roles del equipo · APROBADA (Alejandro, 8 nov 2026) · opción A
+## D-007 · Roles del equipo · APROBADA (Alejandro, 8 nov 2026) · opción A · D-028 propone reemplazarla
 
 **Aprobación.** [Comentario de Alejandro en el PR #22](https://github.com/Amonsalvem/kino/pull/22#issuecomment-6727546229).
 
@@ -246,7 +246,7 @@ Cambia el momento de la comisión de pagos de D-010. Alejandro: «El D también 
 
 **Trazabilidad y HikCentral.** El curador trabaja sobre la forma de trabajar con IA, no sobre el producto. No toca la lógica de ingresos, el Pase ni la sincronización con HikCentral. Cada cambio queda en un PR con su informe y su corrida de Actions.
 
-## D-014 · Precio: pago fijo por conjunto + cobro por casa · APROBADA (Alejandro, 9 nov 2026) · opción E
+## D-014 · Precio: pago fijo por conjunto + cobro por casa · REEMPLAZADA por D-026 (23 dic 2026) · antes APROBADA (Alejandro, 9 nov 2026), opción E
 
 **Número.** Se propuso como D-013 y se renumeró a D-014 porque D-013 ya existía en `main` (curador semanal). El comentario de aprobación dice «D-013».
 
@@ -265,3 +265,97 @@ Precisa la parte de cobro mensual de D-010 (piso por conjunto + cobro por casa).
 **Por qué.** KINO queda entre 12 % y 18 % más barato que Unita en todos los tamaños mientras la integración con el hardware no esté probada. Villas y Refugio juntos dejan $7,9 millones al mes y cubren el sostenimiento ($6,4 millones); con Monte Sereno Sagrada (70 casas, desde enero de 2027), los tres dejan $9,9 millones. Con una cuota de $600.000, KINO pesa entre el 2,2 % (Refugio) y el 3,7 % (Villas) de lo que paga cada casa. El precio de los conjuntos nuevos se revisa con el informe del piloto (H3).
 
 **Trazabilidad y HikCentral.** No cambia el KEY, la autoridad del residente ni la sincronización.
+
+---
+
+## D-025 · Foco en seguridad de parcelaciones vecinas de Monte Sereno · APROBADA (Alejandro, 23 dic 2026)
+
+**Aprobación.** Archivo madre que Alejandro entregó en el chat del proyecto el 23 dic 2026, secciones 1 y 2, marcadas «Decidido». Texto en [`archivo-madre.md`](archivo-madre.md).
+
+**Número.** D-015 a D-024 están en PR abiertos (#35, #37, #38). Esta serie empieza en D-025 para no chocar.
+
+- En esta primera etapa Kino gira alrededor de la seguridad de parcelaciones y copropiedades campestres.
+- El nicho son las vecinas de Monte Sereno al alcance del dron, por anillos: 16 hasta 3 km, 27 de 3 a 5 km, 58 de 5 a 10 km. El resto de la base, hasta 50 km, queda en reserva.
+
+**Reemplaza.** El cliente ideal de noviembre (80 a 400 casas) como filtro de esta etapa y el top 20 por tamaño a 25 km o menos. Fuente del criterio anterior: `eafit/2026-11-roadmap-estrategia/roadmap-estrategia-presupuesto.md`. Queda como historial.
+
+**Trazabilidad y HikCentral.** No cambia el KEY ni la autoridad del residente. Las parcelaciones nuevas pueden no usar HikCentral: la integración con su hardware se verifica en cada venta.
+
+---
+
+## D-026 · Precio: mínimo por 30 predios + cobro por predio adicional · APROBADA (Alejandro, 23 dic 2026, 6:00 p. m.)
+
+**Aprobación.** Archivo madre del 23 dic 2026, sección 4, marcada «Decidido (23 dic, 6:00 PM)».
+
+| Predios | Precio al mes |
+|---|---|
+| Hasta 30 | $600.000 |
+| 60 | $1.200.000 |
+| 100 | $2.000.000 |
+| 200 | $4.000.000 |
+
+Regla: $600.000 al mes incluye hasta 30 predios. Cada predio adicional suma $20.000 al mes.
+
+**Reemplaza.** D-014 E ($1.200.000 por conjunto + $10.000 por casa). Desde 120 predios el precio nuevo cobra más que el anterior. Si el PR #38 se integra, D-018 (precio escalonado) también queda reemplazada.
+
+**Por confirmar.** Costo mensual de soporte y mantenimiento por parcelación (Manuel y Dani). Tope o descuento desde 170 predios. IVA. Si el informe mensual va incluido. Si sigue la comisión de $2.000 por pago (D-012).
+
+**Trazabilidad y HikCentral.** No cambia el KEY, la autoridad del residente ni la sincronización.
+
+---
+
+## D-027 · Seguridad con dron: plan aparte, dron de Monte Sereno · APROBADA (Alejandro, 23 dic 2026)
+
+**Aprobación.** Archivo madre del 23 dic 2026, secciones 4 y 5, marcadas «Decidido».
+
+- La seguridad con dron es otro plan, aparte del precio de D-026. Su valor está sin definir.
+- La cifra de $2.000.000 + $20.000 por casa es una propuesta sin aprobar. No sale a clientes.
+- El dron es un DJI Matrice 4D con Dock 3, sin cámara térmica. Es de Monte Sereno y ya está pagado. Nunca se cuenta como inversión de Kino.
+- Regla de comunicación: ningún material afirma que el dron ya opera o vuela con permisos.
+
+**Por confirmar.** Permisos de Aerocivil (vuelo nocturno y sin ver el dron), licencia de vigilancia que incluya drones, póliza y acuerdo de Monte Sereno para volar sobre las vecinas.
+
+**Trazabilidad y HikCentral.** El aviso de una alerta llega al mismo tiempo a reacción, portería, residente y administración, y deja un informe. No cambia el KEY.
+
+---
+
+## D-028 · Roles del equipo desde diciembre de 2026 · PROPUESTA
+
+El archivo madre (sección 7) trae los roles sin marca de «decidido». Se registran como propuesta para que Alejandro los confirme.
+
+| Opción | Roles | Costo |
+|---|---|---|
+| **A (recomendada)** | Alejandro, gerente y líder comercial. Juanes, socio, consigue reuniones. Manuel y Dani, tecnología. Nico, marketing | Reemplaza D-007. Henry no aparece: hay que decir su papel |
+| B | Mantener D-007 hasta definir el papel de Henry | El repositorio sigue con roles de noviembre que ya no se usan |
+
+**Trazabilidad y HikCentral.** No cambia quién autoriza ingresos ni la sincronización.
+
+---
+
+## D-029 · Todo el software de Kino se programa en Rust · PROPUESTA
+
+El archivo madre (sección 8) lo dice sin marca de «decidido». Contradice `proyecto.md` y `kino/codigo/README.md`, que fijan TypeScript por defecto.
+
+| Opción | Alcance | Costo |
+|---|---|---|
+| A | Rust para todo el software nuevo | La app actual (web) y el equipo de Manuel deben confirmar si pueden migrar |
+| **B (recomendada)** | Rust para el servicio que habla con el hardware y las alarmas. La interfaz sigue con lo que use el equipo de Manuel | Dos lenguajes que mantener |
+| C | Seguir con TypeScript por defecto | Ignora la preferencia del archivo madre |
+
+**Por qué B.** Pide la confirmación de Manuel, que mantiene el código. Rust rinde más donde hay tiempo real (alertas, lectores). En la interfaz el beneficio es menor.
+
+**Trazabilidad y HikCentral.** No cambia el modelo de datos. Una migración del servicio de sincronización exige pruebas contra HikCentral antes de salir.
+
+---
+
+## D-030 · Plan comercial de enero a abril de 2027 · PROPUESTA
+
+El archivo madre (secciones 2, 6 y 8) marca estos puntos como «propuesto».
+
+| Opción | Alcance | Costo |
+|---|---|---|
+| **A (recomendada)** | Puertas de entrada: Elmer (administra cerca de 20 parcelaciones en El Retiro), Constructora San Esteban (4 de las 16), Área Propiedad Horizontal y visita a la portería en las 5 sin contacto. Cuatro encuentros: llamada de 2 min, recorrido de 45, consejo de 20 y asamblea de 40. No se nombra a los aliados ni a Monte Sereno como referencia hasta que lo autoricen. Meta: 3 contratos entre las 16 vecinas al 30 abr 2027 | Depende de que Elmer marque cuáles de las 16 maneja |
+| B | Esperar respuestas de permisos del dron y de Cavalier antes de visitar | Las asambleas ordinarias son de enero a marzo: se pierde la ventana de 2027 |
+
+**Trazabilidad y HikCentral.** No cambia el KEY ni la sincronización.
+

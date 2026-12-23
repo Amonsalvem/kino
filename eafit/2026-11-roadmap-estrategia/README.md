@@ -1,5 +1,7 @@
 # Roadmap, estrategia de servicio y presupuesto
 
+**Historial.** El precio (D-014), el cliente ideal (80 a 400 casas) y la estrategia de este roadmap quedaron reemplazados por [`kino/canon/archivo-madre.md`](../../kino/canon/archivo-madre.md) el 23 dic 2026 (D-025, D-026). Se conserva como entrega académica.
+
 Entrega final de LE005 y, a la vez, la estrategia de crecimiento de Kino. Estado: BORRADOR en co-creación con Alejandro.
 
 | Archivo | Qué tiene | Estado |

@@ -14,14 +14,14 @@ Reglas comunes para toda IA que trabaje en Kino: Claude (Code, claude.ai, Cowork
 
 ## 2. Antes de trabajar
 
-1. Lee [`kino/canon/proyecto.md`](kino/canon/proyecto.md) y [`kino/canon/decisiones.md`](kino/canon/decisiones.md).
+1. Lee [`kino/canon/archivo-madre.md`](kino/canon/archivo-madre.md), [`kino/canon/proyecto.md`](kino/canon/proyecto.md) y [`kino/canon/decisiones.md`](kino/canon/decisiones.md).
 2. Lee el perfil de quien te pide el trabajo en [`personas/`](personas/) y aplícalo.
 3. Revisa los PR en borrador abiertos. Si alguno toca las mismas carpetas que vas a tocar, avisa antes de empezar.
 
 ## 3. Qué manda sobre qué
 
 1. Lo que Alejandro dice en la sesión. Si es una regla de alcance general, regístrala en `decisiones.md` antes de terminar, o se pierde.
-2. `kino/canon/decisiones.md`, entradas APROBADAS.
+2. `kino/canon/archivo-madre.md` y las entradas APROBADAS de `kino/canon/decisiones.md`.
 3. `kino/canon/proyecto.md`.
 4. Evidencia: `pre-kino/inspeccion/` (observado) > entrevistas del 2 sep > documentos académicos.
 5. El resto de `pre-kino/`: contexto, nunca una decisión vigente.
