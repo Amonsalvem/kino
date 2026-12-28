@@ -1,6 +1,6 @@
 # Estado del curador
 
-Memoria del curador entre corridas. El curador lo reescribe cada semana. Última corrida: 9 nov 2026 (`informes/2026-11-09.md`).
+Memoria del curador entre corridas. El curador lo reescribe cada semana. Última corrida: 28 dic 2026 (`informes/2026-12-28.md`).
 
 ## Inventario
 
@@ -18,12 +18,16 @@ Actions sin IA (solo lectura para el curador): «Revisar texto», «Resumen de P
 
 ## Pendientes
 
-- Consultar las fuentes que faltaron el 9 nov 2026: docs.x.ai, Figma MCP, modelcontextprotocol.io, agentskills.io, github.blog/changelog.
-- Confirmar las fechas de Claude Code 2.1.312 a 2.1.319: el changelog no las trae.
+- Cerrar o integrar los PR del curador #36, #39, #40, #41 y #42: los seis (con este) reescriben este archivo. `main` aún trae el estado del 9 nov. Cuarta semana que se pide.
+- Decidir si `curador-semanal.yml` fija `--permission-mode default` y el modelo (5.6 es el predeterminado desde el 21 dic).
+- `KINO_PERSONA` sin definir en sesiones en la nube (séptima semana).
 - `personas/nico.md` no existe; lo decide Alejandro con Nico.
-- `KINO_PERSONA` sin definir en sesiones en la nube.
-- Antes de proponer una decisión, contar D-009 (PR #28) y los demás PR abiertos para el número libre.
-- `mentor`: evaluar su retiro desde el 30 dic 2026 (8 semanas desde el PR #12).
+- Opcional: `REVIEW.md` en la raíz para `/code-review`; probar con `/eval-builder` (Claude Code 2.1.347).
+- Opcional: activar secret scanning de logs de Actions (GitHub, 8 dic 2026).
+- Opcional: `registrar-prompt.py` puede registrar `attachments` (Claude Code 2.1.348); sin necesidad hoy.
+- Número libre para decisiones: D-031 (D-030 está en el PR #43).
+- Fuentes con acceso parcial: el CHANGELOG de Claude Code no trae fechas (se usan las releases por `gh api`); docs.x.ai redirige a docs.grok.com y sus release notes no cargan; `x.ai/news` se consulta con `WebSearch`; github.blog/changelog redirige a `blog.github.com` y pesa 264.000 caracteres (se leyeron los primeros 100.000).
+- `mentor`: 8 semanas se cumplen el 30 dic 2026 (PR #12). En esta corrida se mantiene: AGENTS.md §6 la exige en toda sesión con Alejandro y ninguna función nativa la reemplaza. Reevaluar el 4 ene 2027 con evidencia de uso; `registro-ia/` no tiene registros de sesión para medirlo.
 
 ## Fuentes que vigilar
 
